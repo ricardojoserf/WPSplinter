@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 WPSplinter PoC - Broadcom WPS EAP Fragment Reassembly Buffer Overflow
-Target: MitraStar GPT-2541GNAC (Movistar HGU)
+Target: MitraStar GPT-2541GNAC
 Based on: Quentin Kaiser's WPSplinter research (broadcom-wps)
 """
 
