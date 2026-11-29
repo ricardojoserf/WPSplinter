@@ -1,6 +1,6 @@
 # WPSplinter
 
-WPSplinter is a pre-authentication RCE over WiFi against Broadcom-based routers, built on vulnerability research by [Quentin Kaiser](https://github.com/qkaiser).
+Pre-authentication RCE over WiFi against Broadcom-based routers, built on vulnerability research by [Quentin Kaiser](https://github.com/qkaiser).
 
 Broadcom's `wps_monitor` daemon has a buffer overflow in its EAP-WSC fragment reassembly: it copies data into a fixed 2048-byte buffer but validates against the attacker-controlled 16-bit `declared_len` instead of the real buffer size.
 
